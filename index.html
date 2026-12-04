@@ -6,7 +6,7 @@
   <title>Accueil | Kevin Bagate – Portfolio BTS SIO</title>
   <meta name="description" content="Portfolio BTS SIO de Kevin Bagate.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -19,97 +19,134 @@
 </header>
 <main id="contenu">
 
-<section class="hero">
-  <div>
-    <p class="prompt">Portfolio BTS SIO</p>
-    <h1>Kevin Bagate<br><span class="accent">Étudiant BTS SIO</span></h1>
-    <p class="lead">Intéressé par l'informatique, je présente ici mes réalisations
-      en formation et en milieu professionnel, ainsi que ma veille technologique.</p>
-    <div class="btns">
-      <a class="btn primary" href="docs/CV-Kevin-Bagate.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>
+<section class="banner">
+  <div class="banner-inner">
+    <div class="banner-text">
+      <p class="kicker">Portfolio BTS SIO</p>
+      <h1>Kevin <span>Bagate</span></h1>
+      <p class="role">Étudiant BTS SIO</p>
+      <p class="intro">Intéressé par l'informatique, je présente ici mes réalisations
+        en formation et en milieu professionnel, ainsi que ma veille technologique.</p>
+      <div class="btns">
+        <a class="btn primary" href="#profil" data-open="cv">Voir mon CV</a>
+        <a class="btn" href="#contact">Me contacter</a>
+      </div>
+    </div>
+    <aside class="profile-card">
+      <div class="pc-head"><span class="pc-badge">KB</span><div><strong>Kevin Bagate</strong><small>Fiche profil</small></div></div>
+      <dl>
+        <dt>Formation</dt><dd>BTS SIO – Iris, Paris</dd>
+        <dt>Localisation</dt><dd>Val-d'Oise (95)</dd>
+        <dt>Parcours</dt><dd>Licence de mathématiques puis d'économie-gestion – CY Cergy</dd>
+        <dt>Langues</dt><dd>Français, anglais</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section id="profil" class="block">
+  <h2 class="sec"><span>01</span>Mon profil</h2>
+  <div class="tabs">
+    <div class="tabbar" role="tablist" aria-label="Mon profil">
+      <button class="tab" role="tab" id="tab-apropos" aria-controls="p-apropos" aria-selected="true" tabindex="0"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>À propos</span></button>
+      <button class="tab" role="tab" id="tab-parcours" aria-controls="p-parcours" aria-selected="false" tabindex="-1"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="3"/><circle cx="18" cy="5" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/></svg><span>Parcours</span></button>
+      <button class="tab" role="tab" id="tab-competences" aria-controls="p-competences" aria-selected="false" tabindex="-1"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg><span>Compétences</span></button>
+      <button class="tab" role="tab" id="tab-interets" aria-controls="p-interets" aria-selected="false" tabindex="-1"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg><span>Centres d'intérêt</span></button>
+      <button class="tab" role="tab" id="tab-cv" aria-controls="p-cv" aria-selected="false" tabindex="-1"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span>Mon CV</span></button>
+    </div>
+
+    <div class="tabpanel" role="tabpanel" id="p-apropos" aria-labelledby="tab-apropos">
+      <p>Je m'appelle Kevin Bagate et j'habite dans le Val-d'Oise. J'ai obtenu mon <strong>baccalauréat</strong> au lycée Romain Rolland, puis j'ai suivi une licence de mathématiques
+        puis d'économie-gestion à l'<strong>université CY Cergy Paris</strong>.</p>
+      <p>Je me suis ensuite orienté vers l'informatique et je prépare aujourd'hui le
+        <strong>BTS SIO</strong> (Services Informatiques aux Organisations).
+        Mes expériences professionnelles – restauration, logistique, animation – m'ont appris le travail en équipe,
+        la rigueur et le sens du contact.</p>
+    </div>
+
+    <div class="tabpanel" role="tabpanel" id="p-parcours" aria-labelledby="tab-parcours" hidden>
+      <div class="cols">
+        <div>
+          <h3 class="col-title">Formation</h3>
+          <ol class="steps">
+            <li><span class="when">Nov. 2026 – en cours</span><strong>BTS SIO</strong><span class="where">Iris – École supérieure d'informatique &amp; numérique – Paris</span></li>
+            <li><span class="when">2022 – 2025</span><strong>Licence de mathématiques, puis d'économie-gestion</strong><span class="where">Université CY Cergy Paris</span></li>
+            <li><span class="when">2020 – 2022</span><strong>Baccalauréat général</strong><span class="where">Lycée Romain Rolland – Spécialités : mathématiques, sciences de l'ingénieur, NSI</span></li>
+            <li><span class="when">2018 – 2020</span><strong>Year 8 à Year 10</strong><span class="where">Platanos School – Londres</span></li>
+          </ol>
+        </div>
+        <div>
+          <h3 class="col-title">Expériences professionnelles</h3>
+          <ol class="steps">
+            <li><span class="when">2023</span><strong>Préparateur de commandes</strong><span class="where">Chronopost – Paris</span></li>
+            <li><span class="when">2023</span><strong>Animateur jeunesse (service municipal)</strong><span class="where">Espace Romanet – Paris</span></li>
+            <li><span class="when">2021</span><strong>Assistant garagiste</strong><span class="where">Speedy – Paris (filiale familiale)</span></li>
+            <li><span class="when">2017 – 2019</span><strong>Serveur en restauration</strong><span class="where">Nando's – Londres</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <div class="tabpanel" role="tabpanel" id="p-competences" aria-labelledby="tab-competences" hidden>
+      <p class="muted">Technologies abordées en formation et qualités développées lors de mes expériences.
+        Les langages de programmation sont actuellement <strong>en cours d'apprentissage</strong>.</p>
+      <div class="skills">
+        <div class="skill"><strong>Développement web <em>(en apprentissage)</em></strong><span>HTML5, CSS3, JavaScript, PHP</span></div>
+        <div class="skill"><strong>Bases de données <em>(en apprentissage)</em></strong><span>SQL, MySQL</span></div>
+        <div class="skill"><strong>Langues</strong><span>Français, anglais</span></div>
+        <div class="skill"><strong>Savoir-être</strong><span>Travail en équipe, ponctuel, perspicace, assidu, aimable</span></div>
+      </div>
+    </div>
+
+    <div class="tabpanel" role="tabpanel" id="p-interets" aria-labelledby="tab-interets" hidden>
+      <ul class="chips">
+        <li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-3h14v3"/></svg>Réseaux</li><li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Cybersécurité</li><li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12 3.5 3.5 0 0 0 6 19z"/></svg>Cloud Computing</li>
+        <li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r="1"/><circle cx="18" cy="14" r="1"/></svg>Gaming</li><li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.3-2.3a4 4 0 0 0-5-5L2 10l8-8z"/></svg>Montage PC</li><li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>Voyages</li>
+      </ul>
+    </div>
+
+    <div class="tabpanel" role="tabpanel" id="p-cv" aria-labelledby="tab-cv" hidden>
+      <iframe class="pdf-frame" src="docs/CV-Kevin-Bagate.pdf#view=FitH" title="CV de Kevin Bagate"></iframe>
+      <a class="btn primary" href="docs/CV-Kevin-Bagate.pdf" download>Télécharger mon CV</a>
     </div>
   </div>
-  <div class="id-card" aria-hidden="true">
-    <div class="bar">PROFIL</div>
-    <dl>
-      <dt>Formation</dt><dd>BTS SIO – Iris, Paris</dd>
-      <dt>Localisation</dt><dd>Val-d'Oise (95)</dd>
-      <dt>Parcours</dt><dd>Licence de mathématiques puis d'économie-gestion – CY Cergy</dd>
-      <dt>Langues</dt><dd>Français, anglais</dd>
-    </dl>
-  </div>
 </section>
 
-<section id="apropos">
-  <h2>À propos</h2>
-  <div class="panel">
-    <p>Je m'appelle Kevin Bagate et j'habite dans le Val-d'Oise. J'ai obtenu mon <strong>baccalauréat</strong> au lycée Romain Rolland, puis j'ai suivi une licence de mathématiques
-      puis d'économie-gestion à l'<strong>université CY Cergy Paris</strong>.</p>
-    <p style="margin-top:10px">Je me suis ensuite orienté vers l'informatique et je prépare aujourd'hui le
-      <strong>BTS SIO</strong> (Services Informatiques aux Organisations).
-      Mes expériences professionnelles – restauration, logistique, animation – m'ont appris le travail en équipe,
-      la rigueur et le sens du contact.</p>
-  </div>
-</section>
-
-<section id="competences">
-  <h2>Compétences</h2>
-  <p class="lead">Technologies abordées en formation et qualités développées lors de mes expériences.
-    Les langages de programmation sont actuellement <strong>en cours d'apprentissage</strong>.</p>
-  <div class="skills">
-    <div class="skill"><strong>Développement web <em>(en apprentissage)</em></strong><span>HTML5, CSS3, JavaScript, PHP</span></div>
-    <div class="skill"><strong>Bases de données <em>(en apprentissage)</em></strong><span>SQL, MySQL</span></div>
-    <div class="skill"><strong>Langues</strong><span>Français, anglais</span></div>
-    <div class="skill"><strong>Savoir-être</strong><span>Travail en équipe, ponctuel, perspicace, assidu, aimable</span></div>
-  </div>
-</section>
-
-<section id="parcours">
-  <h2>Parcours</h2>
-  <div class="panel">
-    <div class="timeline">
-      <div class="sub">Formation</div>
-      <div class="item"><div class="date">Nov. 2026 – en cours</div><div><h3>BTS SIO</h3><p>Iris – École supérieure d'informatique &amp; numérique – Paris</p></div></div>
-      <div class="item"><div class="date">2022 – 2025</div><div><h3>Licence de mathématiques, puis d'économie-gestion</h3><p>Université CY Cergy Paris</p></div></div>
-      <div class="item"><div class="date">2020 – 2022</div><div><h3>Baccalauréat général</h3><p>Lycée Romain Rolland – Spécialités : mathématiques, sciences de l'ingénieur, NSI</p></div></div>
-      <div class="item"><div class="date">2018 – 2020</div><div><h3>Year 8 à Year 10</h3><p>Platanos School – Londres</p></div></div>
-      <div class="sub">Expériences professionnelles</div>
-      <div class="item"><div class="date">2023</div><div><h3>Préparateur de commandes</h3><p>Chronopost – Paris</p></div></div>
-      <div class="item"><div class="date">2023</div><div><h3>Animateur jeunesse (service municipal)</h3><p>Espace Romanet – Paris</p></div></div>
-      <div class="item"><div class="date">2021</div><div><h3>Assistant garagiste</h3><p>Speedy – Paris (filiale familiale)</p></div></div>
-      <div class="item"><div class="date">2017 – 2019</div><div><h3>Serveur en restauration</h3><p>Nando's – Londres</p></div></div>
+<section id="contact" class="block">
+  <h2 class="sec"><span>02</span>Contact</h2>
+  <div class="contact">
+    <div class="contact-card">
+      <p>Une question, une opportunité ? N'hésitez pas à me contacter.</p>
+      <a class="contact-line" href="mailto:bagatekevin5@gmail.com"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span><small>Email</small>bagatekevin5@gmail.com</span></a>
+      <div class="contact-line"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><small>Mon école</small>IRIS, Paris 17ᵉ</span></div>
     </div>
-  </div>
-</section>
-
-<section id="interets">
-  <h2>Centres d'intérêt</h2>
-  <div class="interests">
-    <span>Réseaux</span><span>Cybersécurité</span><span>Cloud Computing</span><span>Gaming</span><span>Montage PC</span><span>Voyages</span>
-  </div>
-</section>
-
-<section id="cv">
-  <h2>Mon CV</h2>
-  <div class="panel">
-    <iframe class="pdf-frame" src="docs/CV-Kevin-Bagate.pdf#view=FitH" title="CV de Kevin Bagate"></iframe>
-    <a class="btn primary" href="docs/CV-Kevin-Bagate.pdf" download>Télécharger mon CV</a>
-  </div>
-</section>
-
-<section id="contact">
-  <h2>Contact</h2>
-  <div class="panel">
-    <p>Une question, une opportunité ? N'hésitez pas à me contacter.</p>
-    <div class="btns" style="margin-top:16px">
-      <a class="btn primary" href="mailto:bagatekevin5@gmail.com">bagatekevin5@gmail.com</a>
-    </div>
-    <h3 style="margin-top:24px">Mon école : IRIS, Paris 17<sup>e</sup></h3>
     <iframe class="map-frame" src="https://maps.google.com/maps?q=IRIS%206-8%20impasse%20des%20Deux%20Cousins%2075017%20Paris&amp;output=embed" title="Carte de l'IRIS" loading="lazy"></iframe>
   </div>
 </section>
 
 </main>
+<script>
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  function show(id) {
+    tabs.forEach(function (t) {
+      var on = t.id === 'tab-' + id;
+      t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { show(t.id.slice(4)); });
+    t.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { var n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); n.click(); }
+    });
+  });
+  document.querySelectorAll('[data-open]').forEach(function (a) {
+    a.addEventListener('click', function () { show(a.getAttribute('data-open')); });
+  });
+})();
+</script>
 <footer>
   <p>© 2026 Kevin Bagate – Portfolio BTS SIO</p>
   <div class="f-links">
